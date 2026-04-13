@@ -57,6 +57,7 @@ class CalculatorTest {
     void testDivideByZero() {
         // 0で除算した場合の適切な処理をテストしてください
         // 例外をスローするか、特別な値を返すかを決めて実装してください
+        // Gitー川上テスト
     }
     */
     
